@@ -1,0 +1,1001 @@
+TransactionID,Items
+T1,"Milk, Diapers, Beer"
+T2,Cookies
+T3,"Butter, Milk, Bread, Diapers, Beer"
+T4,"Milk, Butter, Bread"
+T5,"Cookies, Butter, Bread"
+T6,
+T7,"Milk, Cookies, Diapers, Beer"
+T8,
+T9,"Butter, Bread"
+T10,
+T11,"Milk, Diapers, Beer"
+T12,"Butter, Milk, Bread, Diapers, Beer"
+T13,Milk
+T14,"Butter, Bread"
+T15,"Diapers, Beer, Butter, Bread"
+T16,
+T17,"Diapers, Cookies, Beer"
+T18,"Butter, Milk, Bread, Diapers, Beer"
+T19,Milk
+T20,"Diapers, Beer"
+T21,"Milk, Butter, Bread"
+T22,"Milk, Butter, Bread"
+T23,"Butter, Milk, Bread, Diapers, Beer"
+T24,"Diapers, Beer"
+T25,
+T26,"Butter, Bread"
+T27,"Diapers, Beer, Butter, Bread"
+T28,"Butter, Bread"
+T29,"Milk, Butter, Bread"
+T30,"Butter, Bread"
+T31,
+T32,"Butter, Milk, Bread, Diapers, Beer"
+T33,Cookies
+T34,"Diapers, Beer"
+T35,"Butter, Bread"
+T36,"Diapers, Beer, Butter, Bread"
+T37,"Milk, Butter, Bread"
+T38,"Milk, Butter, Bread"
+T39,"Diapers, Beer, Butter, Bread"
+T40,"Diapers, Beer, Butter, Bread"
+T41,"Diapers, Beer, Butter, Bread"
+T42,"Milk, Diapers, Beer"
+T43,"Milk, Butter, Bread"
+T44,"Butter, Bread"
+T45,"Butter, Bread"
+T46,Cookies
+T47,"Milk, Butter, Bread"
+T48,"Butter, Bread"
+T49,"Butter, Bread"
+T50,"Milk, Butter, Bread"
+T51,
+T52,"Milk, Cookies, Butter, Bread"
+T53,"Diapers, Beer, Butter, Bread"
+T54,"Butter, Bread"
+T55,"Diapers, Beer, Butter, Bread"
+T56,
+T57,"Butter, Bread"
+T58,"Diapers, Beer, Butter, Bread"
+T59,"Diapers, Beer, Butter, Bread"
+T60,Milk
+T61,"Butter, Bread"
+T62,"Diapers, Beer, Butter, Bread"
+T63,Milk
+T64,"Butter, Bread"
+T65,"Butter, Milk, Bread, Diapers, Beer"
+T66,
+T67,
+T68,Milk
+T69,"Diapers, Beer"
+T70,"Diapers, Beer, Butter, Bread"
+T71,Milk
+T72,"Cookies, Butter, Bread"
+T73,"Butter, Milk, Bread, Diapers, Beer"
+T74,Milk
+T75,"Butter, Milk, Bread, Diapers, Beer"
+T76,
+T77,"Milk, Butter, Bread"
+T78,
+T79,"Milk, Butter, Bread"
+T80,"Diapers, Beer, Butter, Bread"
+T81,
+T82,"Butter, Bread"
+T83,
+T84,Milk
+T85,"Butter, Bread"
+T86,"Milk, Diapers, Beer"
+T87,"Butter, Bread"
+T88,Milk
+T89,Milk
+T90,"Milk, Diapers, Beer"
+T91,Milk
+T92,"Diapers, Beer, Butter, Bread"
+T93,"Butter, Bread"
+T94,Cookies
+T95,Milk
+T96,Milk
+T97,"Butter, Milk, Bread, Diapers, Beer"
+T98,
+T99,"Diapers, Beer, Butter, Bread"
+T100,"Butter, Bread"
+T101,"Milk, Butter, Bread"
+T102,"Milk, Diapers, Beer"
+T103,Milk
+T104,"Milk, Cookies, Diapers, Beer"
+T105,"Cookies, Butter, Bread"
+T106,"Diapers, Beer, Butter, Bread"
+T107,"Milk, Cookies, Butter, Bread"
+T108,"Diapers, Beer"
+T109,"Cookies, Butter, Bread"
+T110,"Butter, Bread"
+T111,
+T112,
+T113,
+T114,"Butter, Milk, Bread, Diapers, Beer"
+T115,
+T116,"Butter, Milk, Bread, Diapers, Beer"
+T117,"Butter, Milk, Bread, Diapers, Beer"
+T118,Milk
+T119,"Milk, Butter, Bread"
+T120,"Butter, Bread"
+T121,"Milk, Butter, Bread"
+T122,
+T123,"Diapers, Beer, Butter, Bread"
+T124,"Milk, Butter, Bread"
+T125,"Milk, Butter, Bread"
+T126,Milk
+T127,"Diapers, Beer, Butter, Bread"
+T128,"Butter, Milk, Bread, Diapers, Beer"
+T129,Milk
+T130,"Butter, Milk, Bread, Diapers, Beer"
+T131,Milk
+T132,
+T133,"Butter, Milk, Bread, Diapers, Beer"
+T134,"Milk, Butter, Bread"
+T135,"Butter, Bread"
+T136,"Diapers, Cookies, Beer"
+T137,"Butter, Bread"
+T138,Milk
+T139,"Butter, Bread"
+T140,"Butter, Bread"
+T141,"Milk, Butter, Bread"
+T142,"Diapers, Beer"
+T143,
+T144,"Diapers, Beer"
+T145,"Butter, Bread"
+T146,"Cookies, Butter, Bread"
+T147,Milk
+T148,"Milk, Butter, Bread"
+T149,"Butter, Bread"
+T150,"Milk, Diapers, Beer"
+T151,"Butter, Bread"
+T152,
+T153,"Milk, Butter, Bread"
+T154,"Butter, Bread"
+T155,Milk
+T156,"Butter, Milk, Bread, Diapers, Beer"
+T157,"Diapers, Beer, Butter, Bread"
+T158,"Butter, Bread"
+T159,"Butter, Milk, Bread, Diapers, Beer"
+T160,"Milk, Butter, Bread"
+T161,
+T162,
+T163,"Butter, Bread, Diapers, Cookies, Beer"
+T164,
+T165,"Diapers, Beer, Butter, Bread"
+T166,"Milk, Butter, Bread"
+T167,
+T168,"Butter, Bread"
+T169,Milk
+T170,"Diapers, Beer"
+T171,"Milk, Cookies, Diapers, Beer"
+T172,"Butter, Bread"
+T173,"Butter, Bread"
+T174,
+T175,
+T176,Cookies
+T177,"Milk, Butter, Bread"
+T178,"Milk, Butter, Bread"
+T179,Cookies
+T180,"Butter, Bread"
+T181,"Butter, Bread"
+T182,
+T183,"Butter, Bread"
+T184,Milk
+T185,"Milk, Butter, Bread"
+T186,
+T187,"Butter, Bread"
+T188,"Milk, Butter, Bread"
+T189,"Butter, Bread"
+T190,"Diapers, Beer, Butter, Bread"
+T191,
+T192,"Butter, Bread"
+T193,"Butter, Bread"
+T194,"Cookies, Butter, Bread"
+T195,
+T196,
+T197,"Butter, Bread"
+T198,"Milk, Butter, Bread"
+T199,"Diapers, Beer"
+T200,"Butter, Bread"
+T201,"Milk, Butter, Bread"
+T202,"Milk, Butter, Bread"
+T203,"Butter, Bread"
+T204,"Butter, Bread"
+T205,Milk
+T206,Milk
+T207,"Diapers, Beer"
+T208,"Butter, Bread"
+T209,"Butter, Bread"
+T210,Milk
+T211,"Butter, Bread"
+T212,
+T213,Cookies
+T214,"Butter, Bread"
+T215,"Diapers, Beer"
+T216,
+T217,"Diapers, Beer, Butter, Bread"
+T218,"Butter, Bread"
+T219,"Milk, Butter, Bread"
+T220,"Diapers, Beer, Butter, Bread"
+T221,"Butter, Milk, Bread, Diapers, Beer"
+T222,"Diapers, Beer"
+T223,"Butter, Bread"
+T224,"Diapers, Beer, Butter, Bread"
+T225,"Milk, Butter, Bread"
+T226,Milk
+T227,"Butter, Bread"
+T228,"Butter, Bread"
+T229,"Butter, Bread"
+T230,
+T231,
+T232,Milk
+T233,"Milk, Diapers, Beer"
+T234,"Milk, Butter, Bread"
+T235,"Butter, Bread"
+T236,
+T237,"Milk, Butter, Bread"
+T238,
+T239,
+T240,"Butter, Bread"
+T241,
+T242,"Butter, Milk, Bread, Diapers, Beer"
+T243,"Butter, Bread, Diapers, Cookies, Beer"
+T244,
+T245,"Butter, Bread"
+T246,"Diapers, Beer, Butter, Bread"
+T247,
+T248,"Milk, Cookies"
+T249,"Cookies, Butter, Bread"
+T250,"Butter, Bread"
+T251,"Butter, Bread"
+T252,"Butter, Milk, Bread, Diapers, Beer"
+T253,
+T254,"Milk, Butter, Bread"
+T255,"Diapers, Beer, Butter, Bread"
+T256,"Milk, Butter, Bread"
+T257,"Diapers, Beer, Butter, Bread"
+T258,"Butter, Milk, Bread, Diapers, Beer"
+T259,"Milk, Diapers, Beer"
+T260,"Butter, Milk, Bread, Diapers, Cookies, Beer"
+T261,
+T262,"Diapers, Beer"
+T263,Milk
+T264,"Cookies, Butter, Bread"
+T265,"Butter, Bread"
+T266,"Milk, Diapers, Beer"
+T267,"Milk, Butter, Bread"
+T268,"Butter, Bread"
+T269,Milk
+T270,
+T271,"Milk, Butter, Bread"
+T272,"Milk, Butter, Bread"
+T273,"Milk, Cookies, Butter, Bread"
+T274,"Milk, Diapers, Beer"
+T275,
+T276,"Milk, Butter, Bread"
+T277,
+T278,Milk
+T279,"Milk, Diapers, Beer"
+T280,"Butter, Bread"
+T281,
+T282,Milk
+T283,"Milk, Butter, Bread"
+T284,"Milk, Butter, Bread"
+T285,"Milk, Cookies, Butter, Bread"
+T286,Milk
+T287,"Butter, Bread"
+T288,"Butter, Milk, Bread, Diapers, Beer"
+T289,Milk
+T290,"Milk, Butter, Bread"
+T291,"Milk, Butter, Bread"
+T292,Milk
+T293,"Butter, Milk, Bread, Diapers, Beer"
+T294,"Butter, Milk, Bread, Diapers, Beer"
+T295,"Milk, Butter, Bread"
+T296,"Diapers, Beer"
+T297,"Milk, Butter, Bread"
+T298,"Butter, Bread"
+T299,"Milk, Butter, Bread"
+T300,Cookies
+T301,Milk
+T302,"Milk, Butter, Bread"
+T303,"Diapers, Beer, Butter, Bread"
+T304,Milk
+T305,"Milk, Diapers, Beer"
+T306,
+T307,
+T308,"Butter, Bread"
+T309,
+T310,"Butter, Bread"
+T311,"Butter, Bread"
+T312,"Diapers, Beer, Butter, Bread"
+T313,
+T314,"Butter, Bread"
+T315,
+T316,"Butter, Milk, Bread, Diapers, Beer"
+T317,"Butter, Bread"
+T318,"Butter, Bread"
+T319,"Butter, Milk, Bread, Diapers, Beer"
+T320,"Butter, Bread"
+T321,"Milk, Butter, Bread"
+T322,
+T323,"Diapers, Beer, Butter, Bread"
+T324,
+T325,Milk
+T326,
+T327,
+T328,"Butter, Milk, Bread, Diapers, Beer"
+T329,"Diapers, Beer"
+T330,"Diapers, Beer, Butter, Bread"
+T331,"Diapers, Beer"
+T332,Milk
+T333,
+T334,"Butter, Bread"
+T335,"Milk, Butter, Bread"
+T336,"Milk, Butter, Bread"
+T337,Milk
+T338,"Milk, Butter, Bread"
+T339,
+T340,"Butter, Bread"
+T341,"Butter, Bread"
+T342,Milk
+T343,"Diapers, Beer, Butter, Bread"
+T344,"Butter, Milk, Bread, Diapers, Beer"
+T345,"Cookies, Butter, Bread"
+T346,
+T347,"Milk, Butter, Bread"
+T348,"Cookies, Butter, Bread"
+T349,"Milk, Butter, Bread"
+T350,"Diapers, Beer"
+T351,"Milk, Butter, Bread"
+T352,"Milk, Butter, Bread"
+T353,"Diapers, Beer, Butter, Bread"
+T354,"Diapers, Beer, Butter, Bread"
+T355,"Milk, Cookies"
+T356,"Butter, Bread"
+T357,"Butter, Bread"
+T358,"Milk, Butter, Bread"
+T359,
+T360,"Milk, Butter, Bread"
+T361,"Butter, Bread"
+T362,"Diapers, Beer"
+T363,"Butter, Milk, Bread, Diapers, Beer"
+T364,"Butter, Bread"
+T365,"Milk, Butter, Bread"
+T366,"Butter, Bread"
+T367,"Milk, Butter, Bread"
+T368,Milk
+T369,"Butter, Bread"
+T370,Milk
+T371,"Butter, Milk, Bread, Diapers, Beer"
+T372,"Butter, Bread"
+T373,"Milk, Butter, Bread"
+T374,Milk
+T375,"Butter, Bread"
+T376,"Diapers, Beer"
+T377,"Milk, Diapers, Beer"
+T378,"Milk, Butter, Bread"
+T379,
+T380,"Butter, Bread"
+T381,"Milk, Butter, Bread"
+T382,"Diapers, Beer, Butter, Bread"
+T383,"Diapers, Beer, Butter, Bread"
+T384,"Milk, Butter, Bread"
+T385,"Diapers, Beer"
+T386,"Milk, Cookies"
+T387,"Butter, Bread"
+T388,
+T389,"Butter, Milk, Bread, Diapers, Beer"
+T390,"Butter, Bread"
+T391,"Diapers, Beer, Butter, Bread"
+T392,
+T393,Milk
+T394,"Butter, Bread"
+T395,"Diapers, Beer"
+T396,"Diapers, Beer, Butter, Bread"
+T397,"Milk, Butter, Bread"
+T398,"Butter, Bread"
+T399,"Butter, Bread"
+T400,"Butter, Bread"
+T401,Milk
+T402,
+T403,"Milk, Butter, Bread"
+T404,
+T405,"Diapers, Beer, Butter, Bread"
+T406,"Butter, Bread"
+T407,"Milk, Butter, Bread"
+T408,"Butter, Bread"
+T409,
+T410,"Butter, Bread"
+T411,"Butter, Milk, Bread, Diapers, Beer"
+T412,"Diapers, Beer, Butter, Bread"
+T413,"Milk, Butter, Bread"
+T414,
+T415,"Milk, Butter, Bread"
+T416,"Milk, Cookies"
+T417,"Butter, Bread"
+T418,"Butter, Bread"
+T419,
+T420,"Milk, Cookies, Butter, Bread"
+T421,"Diapers, Beer, Butter, Bread"
+T422,Milk
+T423,Milk
+T424,"Cookies, Butter, Bread"
+T425,"Milk, Butter, Bread"
+T426,
+T427,"Butter, Bread"
+T428,"Butter, Bread"
+T429,"Butter, Bread"
+T430,
+T431,Milk
+T432,
+T433,"Milk, Butter, Bread"
+T434,"Milk, Cookies"
+T435,"Milk, Diapers, Beer"
+T436,"Butter, Bread"
+T437,Cookies
+T438,"Milk, Butter, Bread"
+T439,"Butter, Milk, Bread, Diapers, Beer"
+T440,"Milk, Butter, Bread"
+T441,
+T442,"Diapers, Beer, Butter, Bread"
+T443,"Butter, Milk, Bread, Diapers, Beer"
+T444,"Milk, Butter, Bread"
+T445,"Milk, Butter, Bread"
+T446,
+T447,"Milk, Butter, Bread"
+T448,"Milk, Butter, Bread"
+T449,"Butter, Bread"
+T450,"Diapers, Beer"
+T451,"Diapers, Beer, Butter, Bread"
+T452,"Milk, Cookies"
+T453,"Butter, Bread"
+T454,"Diapers, Beer"
+T455,"Cookies, Butter, Bread"
+T456,"Butter, Bread"
+T457,Milk
+T458,
+T459,
+T460,"Diapers, Beer, Butter, Bread"
+T461,"Butter, Bread"
+T462,
+T463,"Milk, Butter, Bread"
+T464,"Butter, Bread"
+T465,Milk
+T466,"Diapers, Beer"
+T467,"Milk, Butter, Bread"
+T468,"Milk, Butter, Bread"
+T469,"Diapers, Beer, Butter, Bread"
+T470,"Milk, Diapers, Beer"
+T471,"Butter, Bread"
+T472,"Milk, Butter, Bread"
+T473,"Milk, Diapers, Beer"
+T474,
+T475,"Butter, Bread"
+T476,"Cookies, Butter, Bread"
+T477,"Diapers, Beer, Butter, Bread"
+T478,"Butter, Bread"
+T479,"Milk, Butter, Bread"
+T480,"Diapers, Beer, Butter, Bread"
+T481,
+T482,"Butter, Bread"
+T483,"Butter, Bread"
+T484,"Butter, Milk, Bread, Diapers, Beer"
+T485,"Milk, Cookies"
+T486,"Butter, Bread"
+T487,
+T488,
+T489,
+T490,"Butter, Bread"
+T491,"Butter, Milk, Bread, Diapers, Beer"
+T492,
+T493,"Butter, Milk, Bread, Diapers, Beer"
+T494,Milk
+T495,"Diapers, Beer"
+T496,"Milk, Butter, Bread"
+T497,"Butter, Bread"
+T498,"Diapers, Beer, Butter, Bread"
+T499,"Butter, Bread"
+T500,"Butter, Bread"
+T501,"Diapers, Beer, Butter, Bread"
+T502,"Butter, Bread"
+T503,
+T504,
+T505,"Milk, Butter, Bread"
+T506,"Butter, Bread"
+T507,
+T508,"Butter, Milk, Bread, Diapers, Beer"
+T509,Cookies
+T510,"Milk, Diapers, Beer"
+T511,"Diapers, Beer"
+T512,
+T513,"Diapers, Beer, Butter, Bread"
+T514,Milk
+T515,"Diapers, Beer, Butter, Bread"
+T516,"Butter, Bread"
+T517,"Milk, Butter, Bread"
+T518,"Butter, Bread"
+T519,Milk
+T520,"Butter, Milk, Bread, Diapers, Beer"
+T521,"Diapers, Beer, Butter, Bread"
+T522,"Butter, Bread"
+T523,Milk
+T524,"Diapers, Beer"
+T525,"Butter, Bread"
+T526,"Butter, Bread, Diapers, Cookies, Beer"
+T527,
+T528,"Diapers, Beer, Butter, Bread"
+T529,"Butter, Bread"
+T530,
+T531,"Diapers, Beer, Butter, Bread"
+T532,"Diapers, Beer, Butter, Bread"
+T533,
+T534,"Butter, Milk, Bread, Diapers, Beer"
+T535,Milk
+T536,"Butter, Bread"
+T537,
+T538,Milk
+T539,"Butter, Milk, Bread, Diapers, Beer"
+T540,"Butter, Bread"
+T541,"Diapers, Beer, Butter, Bread"
+T542,Cookies
+T543,"Butter, Bread"
+T544,"Butter, Bread"
+T545,"Butter, Bread"
+T546,"Butter, Milk, Bread, Diapers, Beer"
+T547,"Butter, Bread"
+T548,"Butter, Bread"
+T549,Milk
+T550,"Butter, Bread"
+T551,"Milk, Diapers, Beer"
+T552,"Milk, Butter, Bread"
+T553,"Diapers, Beer"
+T554,"Diapers, Beer"
+T555,
+T556,"Milk, Butter, Bread"
+T557,"Butter, Milk, Bread, Diapers, Beer"
+T558,"Diapers, Beer, Butter, Bread"
+T559,"Butter, Bread"
+T560,"Butter, Milk, Bread, Diapers, Beer"
+T561,
+T562,"Milk, Butter, Bread"
+T563,"Butter, Bread"
+T564,"Butter, Milk, Bread, Diapers, Beer"
+T565,"Butter, Milk, Bread, Diapers, Beer"
+T566,Milk
+T567,"Milk, Butter, Bread"
+T568,Milk
+T569,"Milk, Butter, Bread"
+T570,"Butter, Bread"
+T571,"Milk, Butter, Bread"
+T572,"Butter, Bread"
+T573,
+T574,"Diapers, Beer"
+T575,
+T576,Milk
+T577,Milk
+T578,"Butter, Bread"
+T579,"Butter, Bread"
+T580,"Diapers, Beer, Butter, Bread"
+T581,"Milk, Cookies"
+T582,
+T583,"Diapers, Beer"
+T584,"Butter, Bread"
+T585,"Milk, Butter, Bread"
+T586,"Butter, Milk, Bread, Diapers, Beer"
+T587,"Diapers, Beer, Butter, Bread"
+T588,"Milk, Butter, Bread"
+T589,"Butter, Bread"
+T590,"Milk, Butter, Bread"
+T591,
+T592,"Milk, Diapers, Beer"
+T593,"Diapers, Beer, Butter, Bread"
+T594,"Cookies, Butter, Bread"
+T595,Milk
+T596,Milk
+T597,"Milk, Butter, Bread"
+T598,"Diapers, Beer, Butter, Bread"
+T599,"Butter, Bread"
+T600,"Milk, Butter, Bread"
+T601,"Diapers, Beer"
+T602,"Butter, Milk, Bread, Diapers, Beer"
+T603,"Butter, Bread"
+T604,"Butter, Milk, Bread, Diapers, Beer"
+T605,
+T606,"Milk, Butter, Bread"
+T607,"Butter, Milk, Bread, Diapers, Beer"
+T608,
+T609,
+T610,"Milk, Butter, Bread"
+T611,"Diapers, Beer, Butter, Bread"
+T612,
+T613,"Butter, Bread"
+T614,Milk
+T615,Milk
+T616,"Butter, Bread"
+T617,
+T618,"Butter, Bread"
+T619,"Diapers, Beer"
+T620,"Butter, Milk, Bread, Diapers, Beer"
+T621,"Butter, Bread"
+T622,"Milk, Butter, Bread"
+T623,Milk
+T624,
+T625,Milk
+T626,
+T627,"Butter, Bread"
+T628,Milk
+T629,Milk
+T630,"Butter, Bread"
+T631,"Cookies, Butter, Bread"
+T632,"Milk, Butter, Bread"
+T633,"Butter, Bread"
+T634,"Butter, Bread"
+T635,"Milk, Butter, Bread"
+T636,"Cookies, Butter, Bread"
+T637,Milk
+T638,Milk
+T639,Milk
+T640,"Milk, Butter, Bread"
+T641,"Cookies, Butter, Bread"
+T642,"Butter, Milk, Bread, Diapers, Beer"
+T643,"Butter, Bread"
+T644,"Butter, Milk, Bread, Diapers, Beer"
+T645,Milk
+T646,"Butter, Bread"
+T647,"Milk, Cookies"
+T648,
+T649,"Butter, Bread"
+T650,"Milk, Butter, Bread"
+T651,"Butter, Bread"
+T652,"Milk, Butter, Bread"
+T653,
+T654,Milk
+T655,"Milk, Diapers, Beer"
+T656,"Diapers, Beer"
+T657,"Butter, Bread"
+T658,Milk
+T659,"Butter, Bread"
+T660,"Milk, Diapers, Beer"
+T661,"Milk, Butter, Bread"
+T662,
+T663,"Butter, Bread"
+T664,"Diapers, Beer, Butter, Bread"
+T665,"Milk, Butter, Bread"
+T666,Milk
+T667,"Milk, Diapers, Beer"
+T668,"Butter, Bread"
+T669,Milk
+T670,"Butter, Bread"
+T671,"Milk, Diapers, Beer"
+T672,"Cookies, Butter, Bread"
+T673,"Milk, Diapers, Beer"
+T674,"Milk, Butter, Bread"
+T675,"Butter, Bread"
+T676,"Butter, Bread"
+T677,"Milk, Butter, Bread"
+T678,"Butter, Milk, Bread, Diapers, Beer"
+T679,
+T680,"Milk, Butter, Bread"
+T681,"Milk, Butter, Bread"
+T682,Milk
+T683,Milk
+T684,"Milk, Cookies"
+T685,"Butter, Bread"
+T686,"Butter, Bread"
+T687,"Butter, Bread"
+T688,"Diapers, Beer, Butter, Bread"
+T689,Cookies
+T690,
+T691,"Milk, Cookies, Butter, Bread"
+T692,"Diapers, Beer"
+T693,
+T694,"Milk, Diapers, Beer"
+T695,Milk
+T696,"Milk, Diapers, Beer"
+T697,
+T698,"Butter, Milk, Bread, Diapers, Beer"
+T699,"Butter, Milk, Bread, Diapers, Beer"
+T700,"Butter, Bread"
+T701,"Butter, Milk, Bread, Diapers, Beer"
+T702,Cookies
+T703,"Milk, Diapers, Beer"
+T704,"Butter, Bread"
+T705,Milk
+T706,Milk
+T707,"Milk, Butter, Bread"
+T708,"Butter, Bread"
+T709,"Diapers, Beer"
+T710,"Milk, Butter, Bread"
+T711,"Butter, Bread"
+T712,"Diapers, Beer, Butter, Bread"
+T713,"Milk, Diapers, Beer"
+T714,"Butter, Milk, Bread, Diapers, Beer"
+T715,Milk
+T716,"Cookies, Butter, Bread"
+T717,"Butter, Milk, Bread, Diapers, Beer"
+T718,"Butter, Bread"
+T719,
+T720,"Butter, Bread"
+T721,"Butter, Milk, Bread, Diapers, Beer"
+T722,Milk
+T723,
+T724,Milk
+T725,"Diapers, Beer, Butter, Bread"
+T726,Milk
+T727,"Butter, Bread"
+T728,Milk
+T729,"Diapers, Beer, Butter, Bread"
+T730,
+T731,"Butter, Milk, Bread, Diapers, Beer"
+T732,"Diapers, Beer, Butter, Bread"
+T733,
+T734,"Butter, Bread"
+T735,
+T736,"Milk, Diapers, Beer"
+T737,"Milk, Butter, Bread"
+T738,"Diapers, Beer"
+T739,
+T740,"Milk, Butter, Bread"
+T741,"Butter, Bread"
+T742,"Cookies, Butter, Bread"
+T743,
+T744,"Diapers, Beer, Butter, Bread"
+T745,"Diapers, Beer, Butter, Bread"
+T746,"Butter, Bread"
+T747,"Butter, Milk, Bread, Diapers, Cookies, Beer"
+T748,"Butter, Milk, Bread, Diapers, Beer"
+T749,
+T750,"Diapers, Beer, Butter, Bread"
+T751,
+T752,"Diapers, Beer, Butter, Bread"
+T753,"Milk, Diapers, Beer"
+T754,Cookies
+T755,"Cookies, Butter, Bread"
+T756,Milk
+T757,"Butter, Milk, Bread, Diapers, Beer"
+T758,"Diapers, Beer"
+T759,"Milk, Butter, Bread"
+T760,"Milk, Butter, Bread"
+T761,"Diapers, Cookies, Beer"
+T762,"Butter, Milk, Bread, Diapers, Beer"
+T763,"Milk, Butter, Bread"
+T764,"Diapers, Beer, Butter, Bread"
+T765,"Diapers, Beer, Butter, Bread"
+T766,"Butter, Milk, Bread, Diapers, Beer"
+T767,Milk
+T768,
+T769,
+T770,"Cookies, Butter, Bread"
+T771,
+T772,
+T773,Milk
+T774,Milk
+T775,"Butter, Bread"
+T776,"Cookies, Butter, Bread"
+T777,"Milk, Butter, Bread"
+T778,"Butter, Bread"
+T779,"Butter, Bread"
+T780,"Butter, Bread"
+T781,"Butter, Milk, Bread, Diapers, Beer"
+T782,"Butter, Bread"
+T783,"Milk, Diapers, Beer"
+T784,"Diapers, Beer"
+T785,"Milk, Butter, Bread"
+T786,Milk
+T787,"Cookies, Butter, Bread"
+T788,Milk
+T789,Milk
+T790,"Milk, Butter, Bread"
+T791,
+T792,"Milk, Butter, Bread"
+T793,"Diapers, Beer"
+T794,"Diapers, Beer"
+T795,"Diapers, Beer"
+T796,"Butter, Bread, Diapers, Cookies, Beer"
+T797,"Diapers, Beer, Butter, Bread"
+T798,"Butter, Milk, Bread, Diapers, Beer"
+T799,"Diapers, Beer"
+T800,"Butter, Bread"
+T801,"Diapers, Beer"
+T802,"Cookies, Butter, Bread"
+T803,Cookies
+T804,"Butter, Bread"
+T805,
+T806,"Butter, Bread"
+T807,"Milk, Butter, Bread"
+T808,Milk
+T809,"Butter, Milk, Bread, Diapers, Beer"
+T810,"Diapers, Beer"
+T811,"Milk, Diapers, Beer"
+T812,
+T813,
+T814,Milk
+T815,"Butter, Bread"
+T816,Milk
+T817,
+T818,"Diapers, Cookies, Beer"
+T819,"Milk, Butter, Bread"
+T820,"Cookies, Butter, Bread"
+T821,"Butter, Bread"
+T822,"Butter, Milk, Bread, Diapers, Beer"
+T823,"Butter, Bread"
+T824,"Butter, Bread"
+T825,"Butter, Milk, Bread, Diapers, Beer"
+T826,"Milk, Butter, Bread"
+T827,
+T828,
+T829,"Milk, Diapers, Beer"
+T830,"Butter, Bread"
+T831,"Butter, Bread"
+T832,"Milk, Diapers, Beer"
+T833,"Milk, Butter, Bread"
+T834,"Butter, Bread"
+T835,"Milk, Diapers, Beer"
+T836,"Milk, Butter, Bread"
+T837,"Butter, Bread"
+T838,
+T839,"Milk, Butter, Bread"
+T840,"Milk, Butter, Bread"
+T841,"Diapers, Beer"
+T842,Milk
+T843,"Milk, Butter, Bread"
+T844,Milk
+T845,"Butter, Bread"
+T846,
+T847,Milk
+T848,Milk
+T849,"Butter, Milk, Bread, Diapers, Beer"
+T850,"Diapers, Beer, Butter, Bread"
+T851,"Milk, Butter, Bread"
+T852,"Milk, Diapers, Beer"
+T853,
+T854,"Butter, Bread"
+T855,"Milk, Butter, Bread"
+T856,"Butter, Milk, Bread, Diapers, Cookies, Beer"
+T857,"Butter, Bread"
+T858,"Diapers, Beer, Butter, Bread"
+T859,Milk
+T860,"Diapers, Beer"
+T861,"Butter, Bread"
+T862,"Butter, Bread"
+T863,"Milk, Cookies"
+T864,Milk
+T865,"Diapers, Beer"
+T866,"Milk, Butter, Bread"
+T867,Milk
+T868,"Butter, Milk, Bread, Diapers, Beer"
+T869,
+T870,"Butter, Bread"
+T871,"Diapers, Beer, Butter, Bread"
+T872,"Milk, Butter, Bread"
+T873,Cookies
+T874,Milk
+T875,Milk
+T876,"Milk, Diapers, Beer"
+T877,"Milk, Butter, Bread"
+T878,"Butter, Bread"
+T879,"Diapers, Beer, Butter, Bread"
+T880,"Butter, Milk, Bread, Diapers, Beer"
+T881,Milk
+T882,Cookies
+T883,"Butter, Bread"
+T884,"Butter, Bread"
+T885,Milk
+T886,Milk
+T887,"Butter, Milk, Bread, Diapers, Beer"
+T888,Milk
+T889,Milk
+T890,Milk
+T891,
+T892,"Diapers, Beer"
+T893,"Milk, Butter, Bread"
+T894,"Butter, Bread"
+T895,"Diapers, Beer, Butter, Bread"
+T896,
+T897,
+T898,
+T899,"Butter, Bread"
+T900,
+T901,Milk
+T902,"Butter, Bread"
+T903,
+T904,"Milk, Butter, Bread"
+T905,
+T906,"Butter, Bread"
+T907,"Milk, Butter, Bread"
+T908,"Milk, Diapers, Beer"
+T909,"Diapers, Beer"
+T910,"Diapers, Beer, Butter, Bread"
+T911,
+T912,"Butter, Bread"
+T913,
+T914,"Milk, Cookies"
+T915,"Butter, Bread"
+T916,
+T917,
+T918,"Milk, Diapers, Beer"
+T919,"Milk, Butter, Bread"
+T920,"Diapers, Beer, Butter, Bread"
+T921,"Milk, Butter, Bread"
+T922,"Butter, Milk, Bread, Diapers, Beer"
+T923,
+T924,"Butter, Bread"
+T925,"Milk, Butter, Bread"
+T926,"Butter, Milk, Bread, Diapers, Beer"
+T927,"Butter, Milk, Bread, Diapers, Beer"
+T928,"Butter, Bread"
+T929,"Butter, Bread"
+T930,
+T931,"Butter, Bread"
+T932,"Milk, Butter, Bread"
+T933,"Cookies, Butter, Bread"
+T934,Milk
+T935,"Cookies, Butter, Bread"
+T936,"Butter, Bread"
+T937,"Milk, Butter, Bread"
+T938,
+T939,Milk
+T940,"Milk, Butter, Bread"
+T941,"Butter, Milk, Bread, Diapers, Beer"
+T942,"Diapers, Beer"
+T943,"Butter, Bread"
+T944,"Diapers, Beer, Butter, Bread"
+T945,"Cookies, Butter, Bread"
+T946,
+T947,"Diapers, Beer, Butter, Bread"
+T948,
+T949,
+T950,"Butter, Bread"
+T951,"Milk, Butter, Bread"
+T952,Milk
+T953,"Butter, Bread"
+T954,"Milk, Butter, Bread"
+T955,"Butter, Bread"
+T956,
+T957,"Butter, Milk, Bread, Diapers, Beer"
+T958,"Butter, Milk, Bread, Diapers, Beer"
+T959,"Butter, Bread"
+T960,"Butter, Bread"
+T961,"Milk, Butter, Bread"
+T962,"Butter, Milk, Bread, Diapers, Beer"
+T963,"Diapers, Beer, Butter, Bread"
+T964,
+T965,"Milk, Butter, Bread"
+T966,Milk
+T967,"Milk, Cookies, Diapers, Beer"
+T968,"Milk, Butter, Bread"
+T969,"Butter, Bread"
+T970,
+T971,"Butter, Bread"
+T972,"Butter, Bread"
+T973,
+T974,"Butter, Bread"
+T975,
+T976,"Butter, Milk, Bread, Diapers, Beer"
+T977,"Butter, Milk, Bread, Diapers, Beer"
+T978,Milk
+T979,"Butter, Bread"
+T980,"Butter, Bread"
+T981,"Milk, Butter, Bread"
+T982,
+T983,
+T984,"Butter, Bread"
+T985,"Butter, Milk, Bread, Diapers, Beer"
+T986,"Milk, Butter, Bread"
+T987,"Milk, Butter, Bread"
+T988,"Diapers, Beer, Butter, Bread"
+T989,"Milk, Diapers, Beer"
+T990,"Diapers, Beer, Butter, Bread"
+T991,"Butter, Milk, Bread, Diapers, Beer"
+T992,"Diapers, Beer, Butter, Bread"
+T993,"Milk, Diapers, Beer"
+T994,"Diapers, Beer"
+T995,
+T996,Milk
+T997,"Diapers, Beer, Butter, Bread"
+T998,"Milk, Butter, Bread"
+T999,"Butter, Milk, Bread, Diapers, Beer"
+T1000,Milk
